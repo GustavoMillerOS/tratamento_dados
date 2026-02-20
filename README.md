@@ -5,7 +5,8 @@ Este projeto faz parte de um desafio prático de análise de dados, onde atuei c
 O dataset original (dados_clientes.csv) apresentava diversas inconsistências comuns no dia a dia de um analista, como valores ausentes, registros duplicados e outliers que poderiam distorcer análises futuras.
 
 * Etapas Realizadas:
-Exploração Inicial: Identificação de tipos de dados, contagem de registros e inspeção das primeiras linhas.
+  
+* Exploração Inicial: Identificação de tipos de dados, contagem de registros e inspeção das primeiras linhas.
 
 * Limpeza de Dados:
 
@@ -13,9 +14,13 @@ Exploração Inicial: Identificação de tipos de dados, contagem de registros e
 
 * Eliminação de duplicatas de IDs e registros redundantes.
 
-* Análise de Outliers: Identificação de valores extremos em Renda e Valor de Compra utilizando IQR (Intervalo Interquartil) e visualização com Boxplots.
+* Análise de Outliers:
 
-* Decisão Estratégica: Manutenção dos outliers (6,67% da base) para preservar o segmento de alto valor em um estudo de caso limitado.
+* Identificação de valores extremos em Renda e Valor de Compra utilizando IQR (Intervalo Interquartil) e visualização com Boxplots.
+
+* Decisão Estratégica:
+
+* Manutenção dos outliers (6,67% da base) para preservar o segmento de alto valor em um estudo de caso limitado.
 
 * Engenharia de Dados:
 
@@ -39,7 +44,9 @@ Exploração Inicial: Identificação de tipos de dados, contagem de registros e
 # 🛠️ Tecnologias Utilizadas
 * Linguagem: Python
 
-* Bibliotecas: * Pandas: Manipulação e tratamento de dados.
+* Bibliotecas:
+
+* Pandas: Manipulação e tratamento de dados.
 
 * NumPy: Suporte matemático.
 
